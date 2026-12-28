@@ -1,0 +1,54 @@
+bundle:
+  name: job-intelligence-v2
+
+variables:
+  catalog:
+    default: workspace
+  schema:
+    default: job_intelligence_v2
+
+workspace:
+  root_path: /Workspace/Users/${workspace.current_user.userName}/.bundle/${bundle.name}/${bundle.target}
+
+sync:
+  exclude:
+    - .github/**
+    - tests/**
+    - .venv/**
+    - output/**
+    - .env
+
+resources:
+  jobs:
+    warehouse:
+      name: job-intelligence-v2-warehouse
+      max_concurrent_runs: 1
+      queue:
+        enabled: true
+      parameters:
+        - name: batch_id
+          default: ""
+      tasks:
+        - task_key: process_landing
+          notebook_task:
+            notebook_path: ./warehouse_notebook.py
+            base_parameters:
+              catalog: ${var.catalog}
+              schema: ${var.schema}
+          timeout_seconds: 1800
+          max_retries: 1
+          min_retry_interval_millis: 60000
+        - task_key: export_dashboard
+          depends_on:
+            - task_key: process_landing
+          notebook_task:
+            notebook_path: ./export_notebook.py
+            base_parameters:
+              catalog: ${var.catalog}
+              schema: ${var.schema}
+          timeout_seconds: 600
+          max_retries: 1
+
+targets:
+  personal:
+    default: true

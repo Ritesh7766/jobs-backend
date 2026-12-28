@@ -1,0 +1,197 @@
+{
+  "boards": [
+    {
+      "source": "greenhouse",
+      "board": "razorpaysoftwareprivatelimited",
+      "company": "Razorpay"
+    },
+    {
+      "source": "greenhouse",
+      "board": "doordashindia",
+      "company": "DoorDash India"
+    },
+    {
+      "source": "greenhouse",
+      "board": "nexla",
+      "company": "Nexla"
+    },
+    {
+      "source": "greenhouse",
+      "board": "scopely",
+      "company": "Scopely"
+    },
+    {
+      "source": "greenhouse",
+      "board": "coeo",
+      "company": "Coeo"
+    },
+    {
+      "source": "greenhouse",
+      "board": "capco",
+      "company": "Capco"
+    },
+    {
+      "source": "greenhouse",
+      "board": "verve",
+      "company": "Verve"
+    },
+    {
+      "source": "greenhouse",
+      "board": "cognite",
+      "company": "Cognite"
+    },
+    {
+      "source": "greenhouse",
+      "board": "konovo",
+      "company": "Konovo"
+    },
+    {
+      "source": "greenhouse",
+      "board": "coherehealth",
+      "company": "Cohere Health"
+    },
+    {
+      "source": "greenhouse",
+      "board": "bitgo",
+      "company": "BitGo"
+    },
+    {
+      "source": "lever",
+      "board": "hevodata",
+      "company": "Hevo Data"
+    },
+    {
+      "source": "lever",
+      "board": "dnb",
+      "company": "Dun & Bradstreet"
+    },
+    {
+      "source": "lever",
+      "board": "brillio-2",
+      "company": "Brillio"
+    },
+    {
+      "source": "lever",
+      "board": "lingarogroup",
+      "company": "Lingaro"
+    },
+    {
+      "source": "ashby",
+      "board": "vinci",
+      "company": "Vinci"
+    },
+    {
+      "source": "ashby",
+      "board": "reacher",
+      "company": "Reacher"
+    },
+    {
+      "source": "ashby",
+      "board": "secfix",
+      "company": "Secfix"
+    },
+    {
+      "source": "ashby",
+      "board": "Certa",
+      "company": "Certa"
+    },
+    {
+      "source": "ashby",
+      "board": "Level-AI",
+      "company": "Level AI"
+    },
+    {
+      "source": "ashby",
+      "board": "interview-kickstart",
+      "company": "Interview Kickstart"
+    },
+    {
+      "source": "ashby",
+      "board": "zapier",
+      "company": "Zapier"
+    },
+    {
+      "source": "ashby",
+      "board": "freehand",
+      "company": "Freehand"
+    },
+    {
+      "source": "ashby",
+      "board": "sardine",
+      "company": "Sardine"
+    },
+    {
+      "source": "greenhouse",
+      "board": "emergentlabsinc",
+      "company": "Emergent"
+    },
+    {
+      "source": "greenhouse",
+      "board": "gravitonresearchcapital",
+      "company": "Graviton Research Capital"
+    },
+    {
+      "source": "greenhouse",
+      "board": "pay2dc",
+      "company": "PayPay India"
+    },
+    {
+      "source": "greenhouse",
+      "board": "sonicwall",
+      "company": "SonicWall"
+    },
+    {
+      "source": "greenhouse",
+      "board": "superapp",
+      "company": "Super.com"
+    },
+    {
+      "source": "lever",
+      "board": "drivetrain",
+      "company": "Drivetrain"
+    },
+    {
+      "source": "lever",
+      "board": "Onehouse",
+      "company": "Onehouse"
+    },
+    {
+      "source": "lever",
+      "board": "netomi",
+      "company": "Netomi"
+    },
+    {
+      "source": "lever",
+      "board": "zimperium",
+      "company": "Zimperium"
+    },
+    {
+      "source": "ashby",
+      "board": "sarvam",
+      "company": "Sarvam"
+    },
+    {
+      "source": "ashby",
+      "board": "nightfall-ai",
+      "company": "Nightfall AI"
+    },
+    {
+      "source": "ashby",
+      "board": "oscilar",
+      "company": "Oscilar"
+    }
+  ],
+  "himalayas": {
+    "enabled": true,
+    "country": "IN",
+    "queries": [
+      "backend engineer",
+      "python developer",
+      "software engineer",
+      "data engineer",
+      "analytics engineer",
+      "data analyst"
+    ],
+    "max_pages": 2
+  }
+}
