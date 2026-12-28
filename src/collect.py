@@ -2,13 +2,15 @@
 import asyncio
 import gzip
 import json
+import os
+from datetime import timedelta
 import uuid
 from pathlib import Path
 from urllib.parse import quote
 
 import httpx
 
-from .common import SOURCES, batch_name, iso, utcnow
+from .common import DIRECT_SOURCES, batch_name, iso, utcnow
 
 class FetchError(Exception):
     pass
@@ -92,6 +94,49 @@ class Collector:
                     if not data["jobs"] or (isinstance(data.get("totalCount"),int) and len(rows)>=data["totalCount"]):
                         break
                 # Search results are never authoritative board snapshots.
+            elif source == "hn_yc":
+                base = "https://hacker-news.firebaseio.com/v0"
+                ids = await self.get(base + "/jobstories.json")
+                if not isinstance(ids, list):
+                    raise FetchError("Invalid HN job stories")
+                ids = list(dict.fromkeys(i for i in ids if type(i) is int and i > 0))[:s["max_items"]]
+                cutoff = (utcnow() - timedelta(days=s["max_age_days"])).timestamp()
+                async def item(i):
+                    try:
+                        return await self.get(f"{base}/item/{i}.json")
+                    except FetchError:
+                        return False
+                posts = await asyncio.gather(*(item(i) for i in ids))
+                for post in posts:
+                    if post is False:
+                        status, error = "partial", "One or more HN items failed"
+                    elif isinstance(post, dict) and post.get("type") == "job" and not post.get("dead") and not post.get("deleted"):
+                        if isinstance(post.get("time"), (int,float)) and post["time"] >= cutoff:
+                            rows.append(post)
+                # A rolling feed, never a complete employer snapshot.
+            elif source == "jooble":
+                # No automatic retry: a free India key has a daily quota.
+                # Never emit exceptions containing the secret URL.
+                key = os.environ.get("JOOBLE_API_KEY", "").strip()
+                if not key:
+                    raise FetchError("Jooble key not configured")
+                try:
+                    async with self.sem:
+                        r = await self.client.post(
+                            "https://in.jooble.org/api/" + quote(key, safe=""),
+                            json={"keywords":s["query"], "location":s["location"], "page":1,
+                                  "ResultOnPage":s["results_per_query"]})
+                    if r.status_code != 200:
+                        raise FetchError(f"Jooble HTTP {r.status_code}")
+                    data = r.json()
+                except httpx.RequestError:
+                    raise FetchError("Jooble network error") from None
+                except ValueError:
+                    raise FetchError("Invalid Jooble JSON") from None
+                if not isinstance(data, dict) or not isinstance(data.get("jobs"), list):
+                    raise FetchError("Invalid Jooble response")
+                rows = data["jobs"]
+                # Search results aren't authoritative for closing a job.
             else:
                 raise FetchError("Unknown source")
         except (FetchError, TypeError, KeyError, AttributeError) as exc:
@@ -104,9 +149,28 @@ class Collector:
         return result
 
 async def collect(config, client=None):
-    boards = [s for s in config["boards"] if s.get("enabled", True) and s["source"] in SOURCES]
+    boards = [s for s in config["boards"] if s.get("enabled", True) and s["source"] in DIRECT_SOURCES]
     search = [{"source":"himalayas","query":q,"pages":min(2,int(config["himalayas"]["max_pages"]))}
               for q in config.get("himalayas",{}).get("queries",[]) if config["himalayas"].get("enabled")]
+    hn = config.get("hn_yc", {})
+    if hn.get("enabled"):
+        search.append({"source":"hn_yc","query":"jobs",
+                       "max_items":max(1,min(200,int(hn.get("max_items",80)))),
+                       "max_age_days":max(1,min(30,int(hn.get("max_age_days",14))))})
+    jooble = config.get("jooble", {})
+    if jooble.get("enabled"):
+        if os.getenv("JOOBLE_API_KEY", "").strip():
+            queries = list(dict.fromkeys(jooble.get("queries", [])))
+            count = min(3,len(queries),max(1,int(jooble.get("queries_per_run",3))))
+            if count:
+                # Rotate by UTC hour, not by job count. At most 72 scheduled calls/day.
+                offset = (int(utcnow().timestamp()) // 3600 * count) % len(queries)
+                search.extend({"source":"jooble","query":queries[(offset+i)%len(queries)],
+                               "location":jooble.get("location","India"),
+                               "results_per_query":max(1,min(50,int(jooble.get("results_per_query",50))))}
+                              for i in range(count))
+        else:
+            print("Jooble: skipped (configure JOOBLE_API_KEY to enable general search)",flush=True)
     if not boards and not search:
         raise ValueError("No sources configured")
     async def fetch(c):

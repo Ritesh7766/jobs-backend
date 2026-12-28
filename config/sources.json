@@ -179,6 +179,864 @@
       "source": "ashby",
       "board": "oscilar",
       "company": "Oscilar"
+    },
+    {
+      "source": "greenhouse",
+      "board": "yipitdata",
+      "company": "YipitData",
+      "evidence_url": "https://job-boards.greenhouse.io/yipitdata/jobs/7064418"
+    },
+    {
+      "source": "greenhouse",
+      "board": "supplyhouse",
+      "company": "SupplyHouse",
+      "evidence_url": "https://job-boards.greenhouse.io/supplyhouse/jobs/6208712004"
+    },
+    {
+      "source": "greenhouse",
+      "board": "eltropyinc",
+      "company": "Eltropy",
+      "evidence_url": "https://job-boards.greenhouse.io/eltropyinc/jobs/4451602009"
+    },
+    {
+      "source": "greenhouse",
+      "board": "tamara",
+      "company": "Tamara",
+      "evidence_url": "https://job-boards.greenhouse.io/tamara/jobs/4709605101"
+    },
+    {
+      "source": "greenhouse",
+      "board": "speechify",
+      "company": "Speechify",
+      "evidence_url": "https://job-boards.greenhouse.io/speechify/jobs/6229253004"
+    },
+    {
+      "source": "greenhouse",
+      "board": "karya",
+      "company": "Karya",
+      "evidence_url": "https://job-boards.greenhouse.io/karya/jobs/5444775008"
+    },
+    {
+      "source": "greenhouse",
+      "board": "ethoslife",
+      "company": "Ethos",
+      "evidence_url": "https://job-boards.greenhouse.io/ethoslife/jobs/8815211002"
+    },
+    {
+      "source": "greenhouse",
+      "board": "glance",
+      "company": "Glance",
+      "evidence_url": "https://job-boards.greenhouse.io/glance/jobs/8054888"
+    },
+    {
+      "source": "greenhouse",
+      "board": "gleanwork",
+      "company": "Glean",
+      "evidence_url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006731005"
+    },
+    {
+      "source": "greenhouse",
+      "board": "smartsheet",
+      "company": "Smartsheet",
+      "evidence_url": "https://job-boards.greenhouse.io/smartsheet/jobs/8418847"
+    },
+    {
+      "source": "greenhouse",
+      "board": "verifone",
+      "company": "Verifone",
+      "evidence_url": "https://job-boards.greenhouse.io/verifone/jobs/7615010003"
+    },
+    {
+      "source": "greenhouse",
+      "board": "sigmoid",
+      "company": "Sigmoid",
+      "evidence_url": "https://job-boards.greenhouse.io/sigmoid/jobs/8936067002"
+    },
+    {
+      "source": "greenhouse",
+      "board": "saucelabs",
+      "company": "Sauce Labs",
+      "evidence_url": "https://job-boards.greenhouse.io/saucelabs/jobs/8402713"
+    },
+    {
+      "source": "greenhouse",
+      "board": "starrez",
+      "company": "StarRez",
+      "evidence_url": "https://job-boards.greenhouse.io/starrez/jobs/5181891008"
+    },
+    {
+      "source": "greenhouse",
+      "board": "coursera",
+      "company": "Coursera",
+      "evidence_url": "https://job-boards.greenhouse.io/coursera/jobs/6264253004"
+    },
+    {
+      "source": "greenhouse",
+      "board": "vmlenterprisesolutions",
+      "company": "VML Enterprise Solutions",
+      "evidence_url": "https://job-boards.greenhouse.io/vmlenterprisesolutions/jobs/8940913002"
+    },
+    {
+      "source": "greenhouse",
+      "board": "wppmedia",
+      "company": "WPP Media",
+      "evidence_url": "https://job-boards.greenhouse.io/wppmedia/jobs/5419149008"
+    },
+    {
+      "source": "greenhouse",
+      "board": "cloudflare",
+      "company": "Cloudflare",
+      "evidence_url": "https://job-boards.greenhouse.io/cloudflare/jobs/8022909"
+    },
+    {
+      "source": "greenhouse",
+      "board": "zetaglobal",
+      "company": "Zeta Global",
+      "evidence_url": "https://job-boards.greenhouse.io/zetaglobal/jobs/6184166004"
+    },
+    {
+      "source": "greenhouse",
+      "board": "machinify-india",
+      "company": "Machinify India",
+      "evidence_url": "https://job-boards.greenhouse.io/machinify-india/jobs/4473700009"
+    },
+    {
+      "source": "greenhouse",
+      "board": "micoworks",
+      "company": "Mico",
+      "evidence_url": "https://job-boards.greenhouse.io/micoworks/jobs/5432563008"
+    },
+    {
+      "source": "greenhouse",
+      "board": "zinier",
+      "company": "Zinier",
+      "evidence_url": "https://job-boards.greenhouse.io/zinier/jobs/4430601009"
+    },
+    {
+      "source": "greenhouse",
+      "board": "purestorage",
+      "company": "Everpure (Pure Storage)",
+      "evidence_url": "https://job-boards.greenhouse.io/purestorage/jobs/8440467"
+    },
+    {
+      "source": "greenhouse",
+      "board": "starburst",
+      "company": "Starburst",
+      "evidence_url": "https://job-boards.greenhouse.io/starburst/jobs/4947885008"
+    },
+    {
+      "source": "greenhouse",
+      "board": "formativgroup",
+      "company": "FormativGroup",
+      "evidence_url": "https://job-boards.greenhouse.io/formativgroup/jobs/4452007009"
+    },
+    {
+      "source": "greenhouse",
+      "board": "neweratech",
+      "company": "New Era Technology",
+      "evidence_url": "https://job-boards.greenhouse.io/neweratech/jobs/8526177002"
+    },
+    {
+      "source": "greenhouse",
+      "board": "apexit",
+      "company": "Apex IT",
+      "evidence_url": "https://job-boards.greenhouse.io/apexit/jobs/4472637009"
+    },
+    {
+      "source": "greenhouse",
+      "board": "cleartelligence",
+      "company": "Cleartelligence",
+      "evidence_url": "https://job-boards.greenhouse.io/cleartelligence/jobs/4514837009"
+    },
+    {
+      "source": "greenhouse",
+      "board": "spauldingridge",
+      "company": "Spaulding Ridge",
+      "evidence_url": "https://job-boards.greenhouse.io/spauldingridge/jobs/6222596004"
+    },
+    {
+      "source": "greenhouse",
+      "board": "tegnaindia",
+      "company": "TEGNA India",
+      "evidence_url": "https://job-boards.greenhouse.io/tegnaindia"
+    },
+    {
+      "source": "greenhouse",
+      "board": "sumologic",
+      "company": "Sumo Logic",
+      "evidence_url": "https://job-boards.greenhouse.io/sumologic/jobs/8353318"
+    },
+    {
+      "source": "greenhouse",
+      "board": "nice",
+      "company": "NICE",
+      "evidence_url": "https://job-boards.greenhouse.io/nice/jobs/5073576101"
+    },
+    {
+      "source": "greenhouse",
+      "board": "orioninnovationnaukri",
+      "company": "Orion Innovation",
+      "evidence_url": "https://job-boards.greenhouse.io/orioninnovationnaukri/jobs/4736737006"
+    },
+    {
+      "source": "greenhouse",
+      "board": "deepintent",
+      "company": "DeepIntent",
+      "evidence_url": "https://job-boards.greenhouse.io/deepintent/jobs/5987259004"
+    },
+    {
+      "source": "greenhouse",
+      "board": "convera",
+      "company": "Convera",
+      "evidence_url": "https://job-boards.greenhouse.io/convera/jobs/5012799101"
+    },
+    {
+      "source": "greenhouse",
+      "board": "energyexemplarllc",
+      "company": "Energy Exemplar",
+      "evidence_url": "https://job-boards.greenhouse.io/energyexemplarllc/jobs/5520006008"
+    },
+    {
+      "source": "greenhouse",
+      "board": "zscaler",
+      "company": "Zscaler",
+      "evidence_url": "https://job-boards.greenhouse.io/zscaler"
+    },
+    {
+      "source": "greenhouse",
+      "board": "twilio",
+      "company": "Twilio",
+      "evidence_url": "https://job-boards.greenhouse.io/twilio"
+    },
+    {
+      "source": "greenhouse",
+      "board": "grafanalabs",
+      "company": "Grafana Labs",
+      "evidence_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6221032004"
+    },
+    {
+      "source": "greenhouse",
+      "board": "truveta",
+      "company": "Truveta",
+      "evidence_url": "https://job-boards.greenhouse.io/truveta/jobs/6304220004"
+    },
+    {
+      "source": "greenhouse",
+      "board": "yext",
+      "company": "Yext",
+      "evidence_url": "https://job-boards.greenhouse.io/yext/jobs/8476900"
+    },
+    {
+      "source": "greenhouse",
+      "board": "appian",
+      "company": "Appian",
+      "evidence_url": "https://job-boards.greenhouse.io/appian/jobs/7977620"
+    },
+    {
+      "source": "greenhouse",
+      "board": "couchbaseinc",
+      "company": "Couchbase",
+      "evidence_url": "https://job-boards.greenhouse.io/couchbaseinc/jobs/4733350006"
+    },
+    {
+      "source": "greenhouse",
+      "board": "point72",
+      "company": "Point72",
+      "evidence_url": "https://job-boards.greenhouse.io/point72/jobs/8389781002"
+    },
+    {
+      "source": "greenhouse",
+      "board": "inmobi",
+      "company": "InMobi",
+      "evidence_url": "https://job-boards.greenhouse.io/inmobi"
+    },
+    {
+      "source": "greenhouse",
+      "board": "postman",
+      "company": "Postman",
+      "evidence_url": "https://job-boards.greenhouse.io/postman/jobs/7761626003"
+    },
+    {
+      "source": "greenhouse",
+      "board": "workatbackbase",
+      "company": "Backbase",
+      "evidence_url": "https://job-boards.greenhouse.io/workatbackbase/jobs/8068927"
+    },
+    {
+      "source": "greenhouse",
+      "board": "tide",
+      "company": "Tide",
+      "evidence_url": "https://job-boards.greenhouse.io/tide/jobs/8215097003"
+    },
+    {
+      "source": "greenhouse",
+      "board": "commvault",
+      "company": "Commvault",
+      "evidence_url": "https://job-boards.greenhouse.io/commvault/jobs/5391562008"
+    },
+    {
+      "source": "greenhouse",
+      "board": "singlestore",
+      "company": "SingleStore",
+      "evidence_url": "https://job-boards.greenhouse.io/singlestore/jobs/7573638"
+    },
+    {
+      "source": "greenhouse",
+      "board": "instawork",
+      "company": "Instawork",
+      "evidence_url": "https://job-boards.greenhouse.io/instawork/jobs/4713739006"
+    },
+    {
+      "source": "greenhouse",
+      "board": "earnin",
+      "company": "EarnIn",
+      "evidence_url": "https://job-boards.greenhouse.io/earnin/jobs/8348302"
+    },
+    {
+      "source": "greenhouse",
+      "board": "amtechsoftware",
+      "company": "Amtech Software",
+      "evidence_url": "https://job-boards.greenhouse.io/amtechsoftware/jobs/4466968009"
+    },
+    {
+      "source": "greenhouse",
+      "board": "celonis",
+      "company": "Celonis",
+      "evidence_url": "https://job-boards.greenhouse.io/celonis/jobs/8198070003"
+    },
+    {
+      "source": "greenhouse",
+      "board": "mariadbplc",
+      "company": "MariaDB",
+      "evidence_url": "https://job-boards.greenhouse.io/mariadbplc/jobs/4960499101"
+    },
+    {
+      "source": "greenhouse",
+      "board": "6sense",
+      "company": "6sense",
+      "evidence_url": "https://job-boards.greenhouse.io/6sense/jobs/8444331"
+    },
+    {
+      "source": "greenhouse",
+      "board": "myriad360",
+      "company": "Myriad360",
+      "evidence_url": "https://job-boards.greenhouse.io/myriad360/jobs/8925124002"
+    },
+    {
+      "source": "greenhouse",
+      "board": "careaccess",
+      "company": "Care Access",
+      "evidence_url": "https://job-boards.greenhouse.io/careaccess/jobs/4537883009"
+    },
+    {
+      "source": "greenhouse",
+      "board": "metropolis",
+      "company": "Metropolis",
+      "evidence_url": "https://job-boards.greenhouse.io/metropolis/jobs/6933758003"
+    },
+    {
+      "source": "greenhouse",
+      "board": "encora10",
+      "company": "Coforge (Encora)",
+      "evidence_url": "https://job-boards.greenhouse.io/encora10/jobs/5290751007"
+    },
+    {
+      "source": "greenhouse",
+      "board": "zocdoc",
+      "company": "Zocdoc",
+      "evidence_url": "https://job-boards.greenhouse.io/zocdoc"
+    },
+    {
+      "source": "greenhouse",
+      "board": "connectwise",
+      "company": "ConnectWise",
+      "evidence_url": "https://job-boards.greenhouse.io/connectwise/jobs/4751439005"
+    },
+    {
+      "source": "greenhouse",
+      "board": "imc",
+      "company": "IMC",
+      "evidence_url": "https://job-boards.greenhouse.io/imc/jobs/4976994101"
+    },
+    {
+      "source": "greenhouse",
+      "board": "nasdaq",
+      "company": "Nasdaq",
+      "evidence_url": "https://job-boards.greenhouse.io/nasdaq/jobs/4536376009"
+    },
+    {
+      "source": "greenhouse",
+      "board": "blenheimchalcotindia",
+      "company": "Blenheim Chalcot India",
+      "evidence_url": "https://job-boards.greenhouse.io/blenheimchalcotindia/jobs/8007068"
+    },
+    {
+      "source": "greenhouse",
+      "board": "fosphamarketing",
+      "company": "Fospha",
+      "evidence_url": "https://job-boards.greenhouse.io/fosphamarketing/jobs/8068993"
+    },
+    {
+      "source": "greenhouse",
+      "board": "nksecuritiesresearch",
+      "company": "NK Securities Research",
+      "evidence_url": "https://job-boards.greenhouse.io/nksecuritiesresearch"
+    },
+    {
+      "source": "greenhouse",
+      "board": "anaplan",
+      "company": "Anaplan",
+      "evidence_url": "https://job-boards.greenhouse.io/anaplan/jobs/8423925002"
+    },
+    {
+      "source": "greenhouse",
+      "board": "dunnhumby",
+      "company": "dunnhumby",
+      "evidence_url": "https://job-boards.greenhouse.io/dunnhumby"
+    },
+    {
+      "source": "greenhouse",
+      "board": "platformscience",
+      "company": "Platform Science",
+      "evidence_url": "https://job-boards.greenhouse.io/platformscience/jobs/7693381003"
+    },
+    {
+      "source": "greenhouse",
+      "board": "devrev",
+      "company": "DevRev",
+      "evidence_url": "https://job-boards.greenhouse.io/devrev/jobs/6147010004"
+    },
+    {
+      "source": "greenhouse",
+      "board": "insurityindia",
+      "company": "Insurity India",
+      "evidence_url": "https://job-boards.greenhouse.io/insurityindia/jobs/4515556009"
+    },
+    {
+      "source": "lever",
+      "board": "paytm",
+      "company": "Paytm",
+      "evidence_url": "https://jobs.lever.co/paytm/bc432411-71ae-499e-a1c1-2f96c33c93c5"
+    },
+    {
+      "source": "lever",
+      "board": "nium",
+      "company": "Nium",
+      "evidence_url": "https://jobs.lever.co/nium/63a33282-ee83-46d6-b97f-7bbbf4415f94"
+    },
+    {
+      "source": "lever",
+      "board": "wahed.com",
+      "company": "Wahed",
+      "evidence_url": "https://jobs.lever.co/wahed.com/3a77f79c-4610-4389-ba48-bc314efa1fb4"
+    },
+    {
+      "source": "lever",
+      "board": "smart-working-solutions",
+      "company": "Smart Working Solutions",
+      "evidence_url": "https://jobs.lever.co/smart-working-solutions/5e442496-35bf-4133-a419-6f3859ea54e3"
+    },
+    {
+      "source": "lever",
+      "board": "reply",
+      "company": "Reply",
+      "evidence_url": "https://jobs.lever.co/reply/131fd9f3-607e-4723-95f3-caade43b92aa"
+    },
+    {
+      "source": "lever",
+      "board": "acceldata",
+      "company": "Acceldata",
+      "evidence_url": "https://jobs.lever.co/acceldata/9c037a7b-4d1a-4c97-a05c-7948072e13e1"
+    },
+    {
+      "source": "lever",
+      "board": "neuron7",
+      "company": "Neuron7",
+      "evidence_url": "https://jobs.lever.co/neuron7/9d4338a0-7d26-498b-af40-116a7e483cbe"
+    },
+    {
+      "source": "lever",
+      "board": "doxel",
+      "company": "Doxel",
+      "evidence_url": "https://jobs.lever.co/doxel/7f6b2263-f6f3-4c85-8bbf-6238bc017e5c"
+    },
+    {
+      "source": "lever",
+      "board": "safe",
+      "company": "Safe Security",
+      "evidence_url": "https://jobs.lever.co/safe/9510407e-70d3-44d6-83f3-feecf7bd729c"
+    },
+    {
+      "source": "lever",
+      "board": "achievers",
+      "company": "Achievers",
+      "evidence_url": "https://jobs.lever.co/achievers/658b070e-de40-4f1f-98bd-65aee11c495d"
+    },
+    {
+      "source": "lever",
+      "board": "meesho",
+      "company": "Meesho",
+      "evidence_url": "https://jobs.lever.co/meesho"
+    },
+    {
+      "source": "lever",
+      "board": "freshworks",
+      "company": "Freshworks",
+      "evidence_url": "https://jobs.lever.co/freshworks"
+    },
+    {
+      "source": "lever",
+      "board": "vendavo",
+      "company": "Vendavo",
+      "evidence_url": "https://jobs.lever.co/vendavo/74da7b9b-5d23-449f-9dea-c89e322d2650"
+    },
+    {
+      "source": "lever",
+      "board": "gohighlevel",
+      "company": "HighLevel",
+      "evidence_url": "https://jobs.lever.co/gohighlevel/29c16f45-a4ca-4eb8-bc4a-1738dc9219c1"
+    },
+    {
+      "source": "lever",
+      "board": "Sprinto",
+      "company": "Sprinto",
+      "evidence_url": "https://jobs.lever.co/Sprinto/83ef80b1-c6ef-40fa-960c-0939fbab72de"
+    },
+    {
+      "source": "lever",
+      "board": "turvo",
+      "company": "Turvo",
+      "evidence_url": "https://jobs.lever.co/turvo/d0717ecd-1b7c-4233-be83-c2c700646a07"
+    },
+    {
+      "source": "lever",
+      "board": "veeva",
+      "company": "Veeva Systems",
+      "evidence_url": "https://jobs.lever.co/veeva/d0704c83-8c0f-4545-8a40-eb48bcfec299"
+    },
+    {
+      "source": "lever",
+      "board": "ttecdigital",
+      "company": "TTEC Digital",
+      "evidence_url": "https://jobs.lever.co/ttecdigital"
+    },
+    {
+      "source": "lever",
+      "board": "pditechnologies",
+      "company": "PDI Technologies",
+      "evidence_url": "https://jobs.lever.co/pditechnologies/272e82ea-0b9b-4629-92f0-eaa2666f85ab"
+    },
+    {
+      "source": "lever",
+      "board": "keyloop",
+      "company": "Keyloop",
+      "evidence_url": "https://jobs.lever.co/keyloop"
+    },
+    {
+      "source": "lever",
+      "board": "entrata",
+      "company": "Entrata",
+      "evidence_url": "https://jobs.lever.co/entrata"
+    },
+    {
+      "source": "lever",
+      "board": "spreetail",
+      "company": "Spreetail",
+      "evidence_url": "https://jobs.lever.co/spreetail/2619f170-0cf6-4d68-8e82-bd43a1d69f02"
+    },
+    {
+      "source": "lever",
+      "board": "jumpcloud",
+      "company": "JumpCloud",
+      "evidence_url": "https://jobs.lever.co/jumpcloud/c8ecd304-2d2c-40a2-81d2-17f41e1d6426"
+    },
+    {
+      "source": "lever",
+      "board": "fampay",
+      "company": "Fam",
+      "evidence_url": "https://jobs.lever.co/fampay/811d4537-ade2-43fa-83c5-e2d07839b402"
+    },
+    {
+      "source": "lever",
+      "board": "omnidian",
+      "company": "Omnidian",
+      "evidence_url": "https://jobs.lever.co/omnidian/7a459b1d-fa8c-42f8-bef3-f2fb779a3c12"
+    },
+    {
+      "source": "lever",
+      "board": "cred",
+      "company": "CRED",
+      "evidence_url": "https://jobs.lever.co/cred/913a6616-78c9-4ca3-8c92-67ddea8a80df"
+    },
+    {
+      "source": "ashby",
+      "board": "APEXX",
+      "company": "APEXX Global",
+      "evidence_url": "https://jobs.ashbyhq.com/APEXX/648a95af-983f-486a-b773-775484ca7beb"
+    },
+    {
+      "source": "ashby",
+      "board": "darkroom",
+      "company": "Darkroom",
+      "evidence_url": "https://jobs.ashbyhq.com/darkroom/827679f7-17cc-481b-bdee-9c60f80fe8d3/"
+    },
+    {
+      "source": "ashby",
+      "board": "g2",
+      "company": "G2",
+      "evidence_url": "https://jobs.ashbyhq.com/g2/c40ad14e-1f6e-4d90-9cb5-598335c54244"
+    },
+    {
+      "source": "ashby",
+      "board": "qlub",
+      "company": "qlub",
+      "evidence_url": "https://jobs.ashbyhq.com/qlub/e343c096-12d0-4ab7-9d88-f9975a5ea85d"
+    },
+    {
+      "source": "ashby",
+      "board": "ahl-saafai",
+      "company": "AHL - Saaf AI",
+      "evidence_url": "https://jobs.ashbyhq.com/ahl-saafai/ef425d16-679c-41f9-b799-68f32bf89e51/"
+    },
+    {
+      "source": "ashby",
+      "board": "triomics",
+      "company": "Triomics",
+      "evidence_url": "https://jobs.ashbyhq.com/triomics/1f3e01da-3f06-44db-b736-df3ce40aec86"
+    },
+    {
+      "source": "ashby",
+      "board": "ServiceTitan",
+      "company": "ServiceTitan",
+      "evidence_url": "https://jobs.ashbyhq.com/ServiceTitan/6f4808f9-c214-48d3-b39a-7dd8fbd0b88c/"
+    },
+    {
+      "source": "ashby",
+      "board": "outmarket",
+      "company": "Outmarket AI",
+      "evidence_url": "https://jobs.ashbyhq.com/outmarket/f1ad2211-ad8e-4c7d-8fd3-350904f24e2c"
+    },
+    {
+      "source": "ashby",
+      "board": "hinge-health",
+      "company": "Hinge Health",
+      "evidence_url": "https://jobs.ashbyhq.com/hinge-health/a59b0796-25b2-4731-aff7-4fb3403bfcdd/"
+    },
+    {
+      "source": "ashby",
+      "board": "opengov",
+      "company": "OpenGov",
+      "evidence_url": "https://jobs.ashbyhq.com/opengov/e2b3220e-f3ff-4c46-8566-d4243fc05c08"
+    },
+    {
+      "source": "ashby",
+      "board": "neuroscale",
+      "company": "Neuroscale AI",
+      "evidence_url": "https://jobs.ashbyhq.com/neuroscale/1b19702b-cce8-4591-8b2d-2a3e6d49b1af/"
+    },
+    {
+      "source": "ashby",
+      "board": "span",
+      "company": "SPAN",
+      "evidence_url": "https://jobs.ashbyhq.com/span/5effd6db-3bd2-49e5-97e9-82ed67272948"
+    },
+    {
+      "source": "ashby",
+      "board": "bolna",
+      "company": "Bolna AI",
+      "evidence_url": "https://jobs.ashbyhq.com/bolna/f7cc2d1d-5fae-494e-9c5f-06404f82f43b"
+    },
+    {
+      "source": "ashby",
+      "board": "Abnormal.ai",
+      "company": "Abnormal AI",
+      "evidence_url": "https://jobs.ashbyhq.com/Abnormal.ai/85e6838f-44a9-4cce-b55f-9728eab51469"
+    },
+    {
+      "source": "ashby",
+      "board": "Wisdom-AI",
+      "company": "Wisdom AI",
+      "evidence_url": "https://jobs.ashbyhq.com/Wisdom-AI/38997748-01fd-4a16-84e9-a135fb056908"
+    },
+    {
+      "source": "ashby",
+      "board": "parspec",
+      "company": "Parspec",
+      "evidence_url": "https://jobs.ashbyhq.com/parspec/33854703-7d89-4bf1-9a08-9555f22cd21b/"
+    },
+    {
+      "source": "ashby",
+      "board": "Rox-Data-Corp",
+      "company": "Rox Data Corp",
+      "evidence_url": "https://jobs.ashbyhq.com/Rox-Data-Corp/6e6b44f9-8bc2-4dfa-9432-5a0d2931a113/"
+    },
+    {
+      "source": "ashby",
+      "board": "ema",
+      "company": "Ema",
+      "evidence_url": "https://jobs.ashbyhq.com/ema/748c829c-cb1d-48cf-90da-780593e89bea/"
+    },
+    {
+      "source": "ashby",
+      "board": "smallest",
+      "company": "Smallest AI",
+      "evidence_url": "https://jobs.ashbyhq.com/smallest/ee55fa7b-c0b6-47fe-89f6-b1db15b4b00c"
+    },
+    {
+      "source": "ashby",
+      "board": "confluent",
+      "company": "Confluent",
+      "evidence_url": "https://jobs.ashbyhq.com/confluent/a93ac05b-0ba3-41a9-aa42-a6258c5c5584"
+    },
+    {
+      "source": "ashby",
+      "board": "Netspend-Careers-Page",
+      "company": "Netspend",
+      "evidence_url": "https://jobs.ashbyhq.com/Netspend-Careers-Page/fe37ecc0-da77-441c-9abb-e2b0f3f907e0/"
+    },
+    {
+      "source": "ashby",
+      "board": "spotdraft",
+      "company": "SpotDraft",
+      "evidence_url": "https://jobs.ashbyhq.com/spotdraft/98278be5-e686-4dec-b5cc-cc2f08713ebb/"
+    },
+    {
+      "source": "ashby",
+      "board": "amplitude",
+      "company": "Amplitude",
+      "evidence_url": "https://jobs.ashbyhq.com/amplitude/e2ba3428-c5d6-4366-8cb3-da53f9d52036"
+    },
+    {
+      "source": "ashby",
+      "board": "kong",
+      "company": "Kong",
+      "evidence_url": "https://jobs.ashbyhq.com/kong/b31f38e4-fe4d-4746-86b4-819e999a8c3d"
+    },
+    {
+      "source": "ashby",
+      "board": "Redis",
+      "company": "Redis",
+      "evidence_url": "https://jobs.ashbyhq.com/Redis/2123e5a2-4eab-4cd4-977b-3a90c0373c6a"
+    },
+    {
+      "source": "ashby",
+      "board": "gainsight",
+      "company": "Gainsight",
+      "evidence_url": "https://jobs.ashbyhq.com/gainsight/928139de-b645-43b3-8101-0d74e73169d4"
+    },
+    {
+      "source": "ashby",
+      "board": "plotlineso",
+      "company": "Plotline",
+      "evidence_url": "https://jobs.ashbyhq.com/plotlineso/86b81623-346c-4bf0-8ed8-ab11785f8c43/"
+    },
+    {
+      "source": "ashby",
+      "board": "clueso",
+      "company": "Clueso",
+      "evidence_url": "https://jobs.ashbyhq.com/clueso/6d0edf5e-9d8e-4428-acfc-55cd11333980"
+    },
+    {
+      "source": "ashby",
+      "board": "Ontic",
+      "company": "Ontic",
+      "evidence_url": "https://jobs.ashbyhq.com/Ontic/27d32707-54e2-47be-be62-376df6d2b0f3/"
+    },
+    {
+      "source": "ashby",
+      "board": "mem0",
+      "company": "Mem0",
+      "evidence_url": "https://jobs.ashbyhq.com/mem0/74a4c176-4bbe-4bf7-b471-06573dba05a1"
+    },
+    {
+      "source": "ashby",
+      "board": "firstwork",
+      "company": "Firstwork",
+      "evidence_url": "https://jobs.ashbyhq.com/firstwork/75ed42df-9999-4cf1-a610-45133fe4df0e/"
+    },
+    {
+      "source": "ashby",
+      "board": "certifyos",
+      "company": "CertifyOS",
+      "evidence_url": "https://jobs.ashbyhq.com/certifyos/59d97c21-ad1c-4529-ade4-b553a9960e39/"
+    },
+    {
+      "source": "ashby",
+      "board": "junipersquare",
+      "company": "Juniper Square",
+      "evidence_url": "https://jobs.ashbyhq.com/junipersquare/ed894470-0034-416a-8555-1d5d72be356e/"
+    },
+    {
+      "source": "ashby",
+      "board": "niural",
+      "company": "Niural",
+      "evidence_url": "https://jobs.ashbyhq.com/niural/381e81e0-fea2-46e3-bef1-9335ddfc07e9"
+    },
+    {
+      "source": "ashby",
+      "board": "allica-bank",
+      "company": "Allica Bank",
+      "evidence_url": "https://jobs.ashbyhq.com/allica-bank/0601f7cd-073c-4844-906f-c52a61018125"
+    },
+    {
+      "source": "ashby",
+      "board": "surveymonkey",
+      "company": "SurveyMonkey",
+      "evidence_url": "https://jobs.ashbyhq.com/surveymonkey/f7685408-1748-49af-9c0d-ed956ad05617"
+    },
+    {
+      "source": "ashby",
+      "board": "curvionblue",
+      "company": "Curvion Blue",
+      "evidence_url": "https://jobs.ashbyhq.com/curvionblue/51a47ca3-ec66-4597-8e4a-31365efd80c5"
+    },
+    {
+      "source": "ashby",
+      "board": "Maxima",
+      "company": "Maxima",
+      "evidence_url": "https://jobs.ashbyhq.com/Maxima/632da5a7-b2a2-4190-9463-fc4391cefcfb/"
+    },
+    {
+      "source": "ashby",
+      "board": "Aspora",
+      "company": "Aspora",
+      "evidence_url": "https://jobs.ashbyhq.com/Aspora/88ea622d-75a8-4bfa-a95e-8f75b34caf05"
+    },
+    {
+      "source": "lever",
+      "board": "smartcuts",
+      "company": "Smartcuts",
+      "evidence_url": "https://jobs.lever.co/smartcuts/972aa8d9-d2e9-4bdb-b410-6a15f460e9cf"
+    },
+    {
+      "source": "lever",
+      "board": "turgon-ai",
+      "company": "Turgon AI",
+      "evidence_url": "https://jobs.lever.co/turgon-ai/c92044c7-b8ab-415c-81aa-60762a3e3b4b"
+    },
+    {
+      "source": "lever",
+      "board": "tryjeeves",
+      "company": "Jeeves",
+      "evidence_url": "https://jobs.lever.co/tryjeeves/ded9e04e-f18e-4d4c-ae43-4b7882c6200b"
+    },
+    {
+      "source": "greenhouse",
+      "board": "prophecysimpledatalabs",
+      "company": "Prophecy",
+      "evidence_url": "https://job-boards.greenhouse.io/prophecysimpledatalabs/jobs/5272050007"
+    },
+    {
+      "source": "greenhouse",
+      "board": "particle41llc",
+      "company": "Particle41",
+      "evidence_url": "https://job-boards.greenhouse.io/particle41llc/jobs/5017517008"
+    },
+    {
+      "source": "greenhouse",
+      "board": "cortex",
+      "company": "Cortex",
+      "evidence_url": "https://job-boards.greenhouse.io/cortex/jobs/5380208008"
     }
   ],
   "himalayas": {
@@ -193,5 +1051,24 @@
       "data analyst"
     ],
     "max_pages": 2
+  },
+  "hn_yc": {
+    "enabled": true,
+    "max_items": 80,
+    "max_age_days": 14
+  },
+  "jooble": {
+    "enabled": true,
+    "queries": [
+      "data engineer",
+      "backend engineer",
+      "python developer",
+      "analytics engineer",
+      "software engineer",
+      "data analyst"
+    ],
+    "queries_per_run": 3,
+    "results_per_query": 50,
+    "location": "India"
   }
 }

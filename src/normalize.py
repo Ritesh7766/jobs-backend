@@ -1,5 +1,6 @@
 """Conservative job identity, role and geography normalization."""
 import re
+from html import unescape
 from .common import parse_date, public_url, sha
 
 SKILLS = ["Python","SQL","PySpark","Spark","Databricks","Airflow","dbt","Kafka",
@@ -17,7 +18,7 @@ def text(value):
 
 def classify(title):
     t = title.lower()
-    if re.search(r"\b(data engineer|data platform|etl developer|data infrastructure|big data engineer|spark engineer)\b",t):
+    if re.search(r"\b(data engineers?|data platform|etl developer|data infrastructure|big data engineer|spark engineer)\b",t):
         return "Data engineering"
     if re.search(r"\b(back.?end|python developer|api engineer|backend|server.side)\b",t):
         return "Backend engineering"
@@ -25,7 +26,7 @@ def classify(title):
         return "Analytics engineering"
     if re.search(r"\b(data analyst|business intelligence analyst|bi analyst)\b",t):
         return "Data analysis"
-    if re.search(r"\b(software engineer|software developer|full.?stack|platform engineer|sde)\b",t):
+    if re.search(r"\b(software engineers?|software developers?|full.?stack|platform engineer|sde)\b",t):
         return "Software engineering"
     return "Other"
 
@@ -61,6 +62,37 @@ def normalize(raw, scope):
         remote = True
         if raw.get("expiryDate") and parse_date(raw["expiryDate"]) and parse_date(raw["expiryDate"]) < scope["fetched_at"]:
             return None
+    elif s == "jooble":
+        key,title,location,url = raw.get("id") or raw.get("link"),raw.get("title"),text(raw.get("location")),raw.get("link")
+        company = text(raw.get("company")) or "Company not specified"
+        description = text(raw.get("snippet"))
+        # The API provides its last-update timestamp, NOT the original publication date.
+        updated = parse_date(raw.get("updated"))
+    elif s == "hn_yc":
+        key = raw.get("id")
+        title = text(raw.get("title"))
+        if raw.get("type") != "job" or raw.get("dead") or raw.get("deleted"):
+            return None
+        # HN job titles normally lead with employer name followed by YC batch.
+        m = re.match(r"^(.+?)\s*\(YC\s+[^)]+\)",title,re.I)
+        if not m:
+            m = re.match(r"^(.+?)\s+(?:is hiring|is looking for)\b",title,re.I)
+        company = m.group(1).strip() if m else "YC startup (see post)"
+        url = raw.get("url") or (f"https://news.ycombinator.com/item?id={key}" if key else None)
+        description = unescape(re.sub(r"<[^>]+>"," ",text(raw.get("text"))))
+        published = parse_date(raw.get("time"))
+        # Only use explicit geography in the title or a dedicated location field.
+        mloc = re.search(r"\blocation\s*:\s*([^;\n]{1,100})",description,re.I)
+        location = mloc.group(1).strip() if mloc else ""
+        if not location:
+            # Title-only matches are conservative: India, worldwide, or remote hints.
+            if INDIA.search(title):
+                location = "India" + (" / Remote" if re.search(r"\bremote\b",title,re.I) else "")
+            elif WORLD.search(title):
+                location = "Remote / Worldwide"
+            elif re.search(r"\bremote\b",title,re.I):
+                location = "Remote (eligibility unverified)"
+        remote = "remote" in location.lower()
     else:
         raise ValueError("Source not supported")
     url = public_url(url)

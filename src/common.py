@@ -12,7 +12,9 @@ PUBLIC_FIELDS = (
     "published_at", "updated_at", "first_seen_at", "last_seen_at", "source",
     "url", "skills", "score", "baseline"
 )
-SOURCES = {"greenhouse", "lever", "ashby", "himalayas"}
+DIRECT_SOURCES = {"greenhouse", "lever", "ashby"}
+SEARCH_SOURCES = {"himalayas", "jooble", "hn_yc"}
+SOURCES = DIRECT_SOURCES | SEARCH_SOURCES
 ROLES = ("Data engineering", "Backend engineering", "Software engineering",
          "Analytics engineering", "Data analysis", "Other")
 

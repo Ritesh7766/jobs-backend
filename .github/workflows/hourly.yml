@@ -17,6 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
+      JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
       DATABRICKS_HOST: ${{ secrets.DATABRICKS_HOST }}
       DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN }}
       DATABRICKS_JOB_ID: ${{ vars.DATABRICKS_JOB_ID }}
@@ -33,6 +34,13 @@ jobs:
             if [[ -z "${!key}" ]]; then echo "Missing configuration: $key"; exit 1; fi
           done
       - uses: actions/checkout@v4
+      - name: Checkout separate Pages repository
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.DASHBOARD_REPOSITORY }}
+          ref: main
+          token: ${{ secrets.DASHBOARD_PUSH_TOKEN }}
+          path: dashboard-site
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -41,13 +49,6 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - name: Collect externally, run Databricks, fetch exact-batch snapshot
         run: python -m src.hourly
-      - name: Checkout separate Pages repository
-        uses: actions/checkout@v4
-        with:
-          repository: ${{ vars.DASHBOARD_REPOSITORY }}
-          ref: main
-          token: ${{ secrets.DASHBOARD_PUSH_TOKEN }}
-          path: dashboard-site
       - name: Publish verified public JSON
         shell: bash
         run: |

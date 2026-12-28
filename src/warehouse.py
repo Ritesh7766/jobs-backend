@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from datetime import datetime, timezone
 
-from .common import BATCH_ID, SOURCES, batch_name, namespace, sha, volume
+from .common import BATCH_ID, SOURCES, DIRECT_SOURCES, batch_name, namespace, sha, volume
 from .normalize import normalize
 
 TABLES = {
@@ -28,18 +28,19 @@ def bootstrap(spark, catalog, schema):
         spark.sql(f"CREATE TABLE IF NOT EXISTS {ns}.{name} ({ddl}) USING DELTA")
     spark.sql(f"""CREATE OR REPLACE VIEW {ns}.gold_active_jobs AS
         WITH closed_direct AS (
-          SELECT job_id FROM {ns}.silver_listings WHERE source <> 'himalayas' GROUP BY job_id
+          SELECT job_id FROM {ns}.silver_listings WHERE source IN ('greenhouse','lever','ashby') GROUP BY job_id
           HAVING MAX(CASE WHEN active THEN 1 ELSE 0 END)=0
         ), live AS (
           SELECT sl.*, MIN(first_seen_at) OVER(PARTITION BY sl.job_id) AS discovered_at,
               MAX(last_seen_at) OVER(PARTITION BY sl.job_id) AS observed_at,
               MAX(CASE WHEN baseline THEN 1 ELSE 0 END) OVER(PARTITION BY sl.job_id) AS baseline_flag,
               ROW_NUMBER() OVER(PARTITION BY sl.job_id ORDER BY
-                 CASE WHEN source='himalayas' THEN 1 ELSE 0 END, last_seen_at DESC, score DESC, listing_id) AS rn
+                 CASE WHEN source IN ('greenhouse','lever','ashby') THEN 0 ELSE 1 END, last_seen_at DESC, score DESC, listing_id) AS rn
           FROM {ns}.silver_listings sl LEFT JOIN closed_direct cd ON sl.job_id=cd.job_id
           WHERE active AND role <> 'Other' AND eligibility <> 'Outside India'
-            AND (source <> 'himalayas' OR last_seen_at >= current_timestamp() - INTERVAL 10 DAYS)
-            AND (source <> 'himalayas' OR cd.job_id IS NULL)
+            AND (source IN ('greenhouse','lever','ashby') OR last_seen_at >= current_timestamp() - INTERVAL 10 DAYS)
+            AND (source IN ('greenhouse','lever','ashby') OR cd.job_id IS NULL)
+            AND (source <> 'hn_yc' OR published_at >= current_timestamp() - INTERVAL 14 DAYS)
         )
         SELECT job_id,company,title,location,role,eligibility,published_at,updated_at,
           discovered_at AS first_seen_at, observed_at AS last_seen_at,source,url,skills,score,
@@ -109,7 +110,7 @@ def prepare(batch, previous):
                      baseline=s not in previous,miss_count=0,active=True)
             unique[r["listing_id"]]=r
         listings.extend(unique.values())
-        complete = scope["complete"] and scope["status"]=="success" and not bad and not duplicate and scope["source"]!="himalayas"
+        complete = scope["complete"] and scope["status"]=="success" and not bad and not duplicate and scope["source"] in DIRECT_SOURCES
         status = "partial" if scope["status"]=="success" and (bad or duplicate) else scope["status"]
         bronze.append(dict(batch_id=batch["batch_id"],scope=s,source=scope["source"],company=scope.get("company",""),
                            fetched_at=fetched,status=status,complete=bool(complete),raw_count=len(scope["records"]),
